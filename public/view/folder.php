@@ -18,7 +18,7 @@
     <div class="index-inner">
         <!-- Page Navigation Starts -->
         <div class="page-navigation-link">
-            <a href="../">Solution Home</a>
+            <a href="../">Solution Home </a>
             &nbsp; / &nbsp;
             <a href="category.php?category=<?= $_GET['category']; ?>"><?= $_GET['category']; ?></a>
             &nbsp; /
